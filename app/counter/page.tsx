@@ -21,9 +21,7 @@ export default function Page() {
         <hr/>
         <CountButton  />
         <CountButton />
-        <CountButton />
-        <p>Here's a link to my github repo</p>
-        <Link href="https://github.com/Jaret-Johnson/NextJS">My github repo</Link>        
+        <CountButton />     
         <ul>
             <li>JSX looks like HTML.</li>
             <li>That gets transpiled into JavaScript</li>
