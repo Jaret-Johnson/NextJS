@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 
 function CountButton() {
@@ -21,8 +22,8 @@ export default function Page() {
         <CountButton  />
         <CountButton />
         <CountButton />
-        <p>Here's a link to my github repo</p>        
-        <Link to https://github.com/Jaret-Johnson/NextJS/>
+        <p>Here's a link to my github repo</p>
+        <Link href="https://github.com/Jaret-Johnson/NextJS">My github repo</Link>        
         <ul>
             <li>JSX looks like HTML.</li>
             <li>That gets transpiled into JavaScript</li>
