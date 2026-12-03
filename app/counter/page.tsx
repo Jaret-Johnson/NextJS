@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 
-function CountButton({step, color}) {
+function Counter({step, color}) {
     const [count, setCount] = useState(0);
     const increment = () => setCount(c => (c + step > 10 ? 0 : c + step));
     return (
