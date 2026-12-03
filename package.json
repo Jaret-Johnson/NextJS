@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
 
-    "dev": "next dev --port 3046",
+    "dev": "next dev --port 3146",
     "build": "next build",
-    "start": "next start --port 3046",
+    "start": "next start --port 3146",
     "lint": "eslint",
     "lint:fix": "eslint --fix"
   },
