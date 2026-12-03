@@ -19,16 +19,9 @@ export default function Page() {
      <>
         <h1>JSX: The Process</h1>
         <hr/>
-        <CountButton  />
-        <CountButton />
-        <CountButton />     
-        <ul>
-            <li>JSX looks like HTML.</li>
-            <li>That gets transpiled into JavaScript</li>
-            <li>That creates React elements (JS objects)</li>
-            <li>That ReactDOM uses to create/update DOM nodes.</li>
-            <li>That the browser displays as HTML elements</li>
-        </ul>
+        <div><CountButton  /></div>
+        <div><CountButton  /></div>
+        <div><CountButton  /></div>
     </>
 );
 }
