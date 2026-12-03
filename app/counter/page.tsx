@@ -3,13 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 
-function CountButton() {
+function CountButton({step, color}) {
     const [count, setCount] = useState(0);
+    const increment = () => setCount(c => (c + step > 10 ? 0 : c + step));
     return (
         <>
-        <button onClick={() => setCount((previous) => previous + 1)}>
-            +1: {count}
+        <button onClick={increment} style={{ backgroundColor: color }}>
+            +{step}: {count}
         </button>
+        <div>{count}</div>
         </>
     );
 }
@@ -19,9 +21,8 @@ export default function Page() {
      <>
         <h1>JSX: The Process</h1>
         <hr/>
-        <div><CountButton  /></div>
-        <div><CountButton  /></div>
-        <div><CountButton  /></div>
+        <Counter step={1} color="lightblue" />
+        <Counter step={2} color="lightgreen" />
     </>
 );
 }
