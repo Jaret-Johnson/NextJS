@@ -9,7 +9,7 @@ function Counter({step, color}) {
     return (
         <>
         <button onClick={increment} style={{ backgroundColor: color }}>
-            +{step}: {count}
+            +{step}
         </button>
         <div>{count}</div>
         </>
